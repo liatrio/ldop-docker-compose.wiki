@@ -1,1 +1,1 @@
-![Liatrio](https://liatrio.com/wp-content/uploads/2015/10/Liatrio_Logo_200x63.png?style=centerme)
+<p align="center"><img src="https://liatrio.com/wp-content/uploads/2015/10/Liatrio_Logo_200x63.png></p>
