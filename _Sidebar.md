@@ -1,7 +1,7 @@
   - [Home](https://github.com/liatrio/ldop-docker-compose/wiki)  
   - [Jenkins](https://github.com/liatrio/ldop-docker-compose/wiki/Jenkins)
   - [Gerrit](https://github.com/liatrio/ldop-docker-compose/wiki/Gerrit)
-  - [Sonarqube](https://github.com/liatrio/ldop-docker-compose/wiki/Sonarqube)
+  - [SonarQube](https://github.com/liatrio/ldop-docker-compose/wiki/SonarQube)
   - [Nexus](https://github.com/liatrio/ldop-docker-compose/wiki/Nexus)
   - [Kibana](https://github.com/liatrio/ldop-docker-compose/wiki/Kibana)
   - [Selenium](https://github.com/liatrio/ldop-docker-compose/wiki/Selenium)
