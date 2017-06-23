@@ -6,5 +6,5 @@
   - [Kibana](https://github.com/liatrio/ldop-docker-compose/wiki/Kibana)
   - [Selenium](https://github.com/liatrio/ldop-docker-compose/wiki/Selenium)
   - [Sensu](https://github.com/liatrio/ldop-docker-compose/wiki/Sensu)
-  - [Self Service Password](https://github.com/liatrio/ldop-docker-compose/wiki/Selfservicepassword)
-  - [LDAP Admin](https://github.com/liatrio/ldop-docker-compose/wiki/Selfservicepassword)
+  - [Self Service Password](https://github.com/liatrio/ldop-docker-compose/wiki/Self-Service-Password)
+  - [LDAP Admin](https://github.com/liatrio/ldop-docker-compose/wiki/LDAP-Admin)
